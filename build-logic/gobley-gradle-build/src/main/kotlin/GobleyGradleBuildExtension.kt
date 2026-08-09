@@ -76,7 +76,7 @@ private fun Project.configureProjectProperties(
 
 private fun Project.configureKotlinProperties() {
     extensions.configure(KotlinJvmProjectExtension::class.java) {
-        jvmToolchain(17)
+        jvmToolchain(21)
     }
 }
 
